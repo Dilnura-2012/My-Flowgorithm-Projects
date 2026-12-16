@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgoritm 5"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 05:10:47 PM"/>
+        <attribute name="created" value="dXNlcjtXSU5ET1dTMTEtRElMTlU7MjAyNi0xMi0xNjswNTowMDozOCBQTTsyODA1"/>
+        <attribute name="edited" value="dXNlcjtXSU5ET1dTMTEtRElMTlU7MjAyNi0xMi0xNjswNToxMDo0NyBQTTs4OzI5MjE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a % 2 == 1 and b % 2 == 1 or a % 2 == 0 and b % 2 == 1">
+                <then>
+                    <output expression="&quot;true&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;false&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
